@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="UtkarshSuite" parallel="tests" thread-count="2">
+  <test name="Demo Test">
+  <parameter name="browser" value="chrome"/>     
+ 
+    <classes>
+      <class name="AutomationDemo.AutomationDemo.NewTest"/>
+      
+    </classes>
+  </test> <!-- Test -->
+   <test name="FirefoxTest">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="AutomationDemo.AutomationDemo.NewTest"/>
+        </classes>
+    </test>
+</suite> <!-- Suite -->
+
+
+POm.xml
+<properties>
+                        <property>
+                        <name>threadpoolsize</name>
+                        <Valye>2</Valye>
+                        </property>
+                        </properties>
+						
